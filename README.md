@@ -12,7 +12,7 @@ Brown-butter brioche donuts with a matcha glaze: exact amounts, a timed method w
 python3 main.py
 ```
 
-Writes the recipe (978 characters) to `/output/entry.txt`.
+Writes the recipe (975 characters) to `/output/entry.txt`.
 
 ---
 
