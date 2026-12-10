@@ -10,7 +10,7 @@ import os
 
 RECIPE = """Brown-Butter Brioche Donuts, Matcha Glaze \u2014 makes 12.
 
-DOUGH: 500g bread flour, 7g instant yeast, 60g caster sugar, 10g fine salt, 2 large eggs, 240ml whole milk, 60g brown butter, 5ml vanilla extract.
+DOUGH: 500g bread flour, 7g instant yeast, 60g caster sugar, 10g fine salt, 2 large eggs (100g), 240ml whole milk, 60g brown butter, 5ml vanilla extract.
 GLAZE: 150g icing sugar, 4g matcha, sifted, 45ml warm milk, 20g warm brown butter, 1g salt.
 
 1. Warm the milk to 38\u00b0C. Stir in the yeast and 5g sugar; rest 5 min until foamy.
